@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mohamed 👋
 
-<!--
-**mn7800738-web/mn7800738-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student in Cairo, specializing in AI. I'm looking for remote AI/ML internships and part-time work while I finish my degree (graduating 2028).
 
-Here are some ideas to get you started:
+## What I work on
+- **AI / ML** — GlucoSense, an AI project on glucose data
+- **Data** — cleaning and analysis with Python, SQL and Excel (Power Query)
+- **Web** — frontend for a team ASP.NET Core web application
+- **Graphics** — C++ / OpenGL (GLUT) lab projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+Python · SQL · C++ · JavaScript · HTML/CSS · Excel · OpenGL
+
+## Certifications
+MCIT · Microsoft Egypt · Huawei · AMIT · AI Ambassadors
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/mohamed-nasser-b5a921295
+- Email: mn7800738@gmail.com
